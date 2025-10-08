@@ -1,0 +1,46 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+23
+-sourcepath
+'C:/Users/USER/Documents/NetBeansProjects/Asignacion06_00000267652/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/USER/Documents/NetBeansProjects/Asignacion06_00000267652/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Asignacion06_00000267652 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Asignacion06_00000267652 1.0-SNAPSHOT API'
+excepciones
+implementaciones
+interfaces
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\src\main\java = 1759889042657
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\allclasses-index.html = 1759900441816
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\allpackages-index.html = 1759900441821
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\element-list = 1759900441670
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\help-doc.html = 1759900441866
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\index-all.html = 1759900441852
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\index.html = 1759900441785
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\member-search-index.js = 1759900441830
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\module-search-index.js = 1759900441824
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\overview-summary.html = 1759900441860
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\overview-tree.html = 1759900441777
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\package-search-index.js = 1759900441826
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\search.html = 1759900441856
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\serialized-form.html = 1759900441723
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\tag-search-index.js = 1759900441832
+C:\Users\USER\Documents\NetBeansProjects\Asignacion06_00000267652\target\reports\apidocs\type-search-index.js = 1759900441828

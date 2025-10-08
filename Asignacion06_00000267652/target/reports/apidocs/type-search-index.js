@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"implementaciones","l":"DoubleLinkedList"},{"p":"interfaces","l":"IDoubleList","k":"10"},{"p":"interfaces","l":"IList","k":"10"},{"p":"excepciones","l":"ListException","k":"13"}];updateSearchResults();
